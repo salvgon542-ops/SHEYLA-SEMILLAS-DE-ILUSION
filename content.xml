@@ -1,0 +1,1110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260403232236VBOAGM</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260403232236O79WPR</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>&quot;PROYECTO SEMILLAS DE ILUSIÓN&quot;</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Creamos un huerto escolar desde cero.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Sheyla Álvarez González</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>El proyecto nace de la ilusión del alumnado por cambiar una zona del centro educativo que no se estaba utilizando en un proyecto de huerto escolar. De este modo hay más zonas donde aprender y donde estar en el recreo, cultivando u observando los cultivos.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1775251059225</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_extraHeadContent</key>
+    <value>SEMILLAS DE ILUSIÓN</value>
+  </odeProperty>
+  <odeProperty>
+    <key>footer</key>
+    <value>Sheyla Álvarez González</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mnjen7x6-tyvdvqkry</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿En qué consiste nuestro proyecto?</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿En qué consiste nuestro proyecto?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿En qué consiste nuestro proyecto?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>¿En qué consiste nuestro proyecto?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value>Descripción del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value>A continuación vamos a describir en qué consiste el proyecto &quot;Semillas de Ilusión&quot;</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnjen7x6-tyvdvqkry</odePageId>
+      <odeBlockId>20260403093021KNRJOR</odeBlockId>
+      <blockName>&quot;Semillas de Ilusión&quot;</blockName>
+      <iconName>roadmap</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnjen7x6-tyvdvqkry</odePageId>
+          <odeBlockId>20260403093021KNRJOR</odeBlockId>
+          <odeIdeviceId>202604012122208209QB</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>Este proyecto no nació de los profesores, ni de los libros de texto... ¡nació de vosotros! Todo empezó cuando os fijasteis en ese rincón del patio que estaba cerrado y sin uso. En lugar de dejarlo así, propusisteis transformarlo en un huerto urbano.</p>
+<p>El colegio ha escuchado vuestra propuesta y nos ha dado un presupuesto (un dinero máximo que podemos gastar). Ahora, el reto es demostrar que somos capaces de gestionar ese dinero, diseñar el espacio y construir un huerto real donde todos seamos iguales y trabajemos en equipo.</p>
+<p><strong>¿Qué vamos a hacer? (Nuestras misiones)</strong><br>Para que el huerto sea un éxito, vamos a trabajar en distintas fases que mezclan el trabajo de campo con la tecnología:</p>
+<p><strong>Diseño y Planificación (Mates y Dibujo):</strong></p>
+<p>Mediremos el terreno real.<br>Dibujaremos los planos a escala.<br>Decidiremos cómo serán los bancales (las cajas donde plantaremos) aprovechando al máximo el espacio.<br><strong>Ingeniería en el Huerto:</strong></p>
+<p>Aprenderemos a montar un sistema de riego automático para que nuestras plantas nunca pasen sed, incluso cuando no estemos en el cole.<br>Montaremos las estructuras y prepararemos la tierra.<br><strong>Diario Digital (El Blog):</strong></p>
+<p>No queremos que nada se olvide. Iremos subiendo fotos, textos y progresos a nuestro blog oficial. ¡Será nuestra bitácora de científicos y agricultores!<br><strong>Gran Estreno Final:</strong></p>
+<p>Como broche de oro, editaremos un vídeo documental. En él explicaremos todo el proceso: desde que el rincón estaba vacío hasta que vimos crecer la primera lechuga o tomate.<br>&nbsp;<br><strong>Un Proyecto "Híbrido" (Online + Offline)</strong><br>Este proyecto es especial porque une lo mejor de dos mundos:</p>
+<p>Offline: Mancharnos las manos con la tierra, usar la cinta métrica, construir y plantar.<br>Online: Investigar sobre plantas en internet, gestionar el presupuesto en hojas de cálculo, escribir en el blog y editar nuestro vídeo final.<br>&nbsp;<br><strong>Autoevaluación: ¿Cómo lo hemos hecho?</strong><br>Al final de cada etapa, nosotros mismos seremos los jueces de nuestro trabajo. No se trata solo de si las plantas crecen, sino de:</p>
+<p>¿Cómo nos hemos organizado en equipo?<br>¿Hemos respetado el presupuesto o nos hemos pasado?<br>¿Qué problemas surgieron y cómo los solucionamos?<br><strong>"Semillas de Ilusión"</strong> es la prueba de que cuando el alumnado se propone algo, el patio se transforma.</p>
+<p><strong>¡Manos a la tierra!</strong></p>
+<p><strong><img src="{{context_path}}/content/resources/202604012122208209QB/ChatGPT_Image_1_abr_2026_21_48_43.png" title="MANOS CON TIERRA" width="1024" height="1536" alt="MANOS CON TIERRA"></strong></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202604012122208209QB","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"De una idea en el patio, a un huerto para todos.","textTextarea":"<p>Este proyecto no nació de los profesores, ni de los libros de texto... ¡nació de vosotros! Todo empezó cuando os fijasteis en ese rincón del patio que estaba cerrado y sin uso. En lugar de dejarlo así, propusisteis transformarlo en un huerto urbano.</p>\n<p>El colegio ha escuchado vuestra propuesta y nos ha dado un presupuesto (un dinero máximo que podemos gastar). Ahora, el reto es demostrar que somos capaces de gestionar ese dinero, diseñar el espacio y construir un huerto real donde todos seamos iguales y trabajemos en equipo.</p>\n<p><strong>¿Qué vamos a hacer? (Nuestras misiones)</strong><br />Para que el huerto sea un éxito, vamos a trabajar en distintas fases que mezclan el trabajo de campo con la tecnología:</p>\n<p><strong>Diseño y Planificación (Mates y Dibujo):</strong></p>\n<p>Mediremos el terreno real.<br />Dibujaremos los planos a escala.<br />Decidiremos cómo serán los bancales (las cajas donde plantaremos) aprovechando al máximo el espacio.<br /><strong>Ingeniería en el Huerto:</strong></p>\n<p>Aprenderemos a montar un sistema de riego automático para que nuestras plantas nunca pasen sed, incluso cuando no estemos en el cole.<br />Montaremos las estructuras y prepararemos la tierra.<br /><strong>Diario Digital (El Blog):</strong></p>\n<p>No queremos que nada se olvide. Iremos subiendo fotos, textos y progresos a nuestro blog oficial. ¡Será nuestra bitácora de científicos y agricultores!<br /><strong>Gran Estreno Final:</strong></p>\n<p>Como broche de oro, editaremos un vídeo documental. En él explicaremos todo el proceso: desde que el rincón estaba vacío hasta que vimos crecer la primera lechuga o tomate.<br /> <br /><strong>Un Proyecto \"Híbrido\" (Online + Offline)</strong><br />Este proyecto es especial porque une lo mejor de dos mundos:</p>\n<p>Offline: Mancharnos las manos con la tierra, usar la cinta métrica, construir y plantar.<br />Online: Investigar sobre plantas en internet, gestionar el presupuesto en hojas de cálculo, escribir en el blog y editar nuestro vídeo final.<br /> <br /><strong>Autoevaluación: ¿Cómo lo hemos hecho?</strong><br />Al final de cada etapa, nosotros mismos seremos los jueces de nuestro trabajo. No se trata solo de si las plantas crecen, sino de:</p>\n<p>¿Cómo nos hemos organizado en equipo?<br />¿Hemos respetado el presupuesto o nos hemos pasado?<br />¿Qué problemas surgieron y cómo los solucionamos?<br /><strong>\"Semillas de Ilusión\"</strong> es la prueba de que cuando el alumnado se propone algo, el patio se transforma.</p>\n<p><strong>¡Manos a la tierra!</strong></p>\n<p><strong><img src=\"{{context_path}}/content/resources/202604012122208209QB/ChatGPT_Image_1_abr_2026_21_48_43.png\" title=\"MANOS CON TIERRA\" width=\"1024\" height=\"1536\" alt=\"MANOS CON TIERRA\" /></strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnjen7xa-246nbzbnb</odePageId>
+  <odeParentPageId>page-mnjen7x6-tyvdvqkry</odeParentPageId>
+  <pageName>Información importante</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Información importante</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Información importante</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnjen7xa-246nbzbnb</odePageId>
+      <odeBlockId>20260403093021HEUUEK</odeBlockId>
+      <blockName>Información para el alumnado participante</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnjen7xa-246nbzbnb</odePageId>
+          <odeBlockId>20260403093021HEUUEK</odeBlockId>
+          <odeIdeviceId>20260401220053488HQ9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><img src="{{context_path}}/content/resources/20260401220053488HQ9/Proteccion_de_datos_y_derechos_digitales.jpg" title="DERECHOS Y PROTECCION" width="800" height="2000" alt="INFOGRAFIA"></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260401220053488HQ9","textInfoDurationInput":"","textInfoDurationTextInput":"PROTECCIÓN DE DATOS","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"DERECHOS DIGITALES","textTextarea":"<p><img src=\"{{context_path}}/content/resources/20260401220053488HQ9/Proteccion_de_datos_y_derechos_digitales.jpg\" title=\"DERECHOS Y PROTECCION\" width=\"800\" height=\"2000\" alt=\"INFOGRAFIA\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnjen7xa-246nbzbnb</odePageId>
+      <odeBlockId>20260403093021NGDCBN</odeBlockId>
+      <blockName>Guia didáctica</blockName>
+      <iconName>guide</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnjen7xa-246nbzbnb</odePageId>
+          <odeBlockId>20260403093021NGDCBN</odeBlockId>
+          <odeIdeviceId>20260401220824057BM9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><strong>INFORMACIÓN PARA EL PROFESORADO PARTICIPANTE</strong></p>
+<p>Esta guía ofrece una visión técnica del proyecto para facilitar su réplica o comprensión pedagógica. "Semillas de Ilusión" es una situación de aprendizaje competencial que integra las áreas de Matemáticas, Ciencias de la Naturaleza, Lengua y Educación Plástica y Visual.</p>
+<p>Relación de Tareas con&nbsp; los criterios de Evaluación resumidos, además de las tareas propuestas y la duración estimada. No obstante, nuestro proyecto está abierto a que cada docente añada lo que le parezca conveniente y provechoso para el proyecto.</p>
+<p><a href="{{context_path}}/content/resources/20260401220824057BM9/Cuadro_relacion_curricular.pdf" title="CRITERIOS" size="55.46 KB" id="link_0">Tabla de relación curricular</a></p>
+<p><br></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260401220824057BM9","textInfoDurationInput":"","textInfoDurationTextInput":"Para el profesorado","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>INFORMACIÓN PARA EL PROFESORADO PARTICIPANTE</strong></p>\n<p>Esta guía ofrece una visión técnica del proyecto para facilitar su réplica o comprensión pedagógica. \"Semillas de Ilusión\" es una situación de aprendizaje competencial que integra las áreas de Matemáticas, Ciencias de la Naturaleza, Lengua y Educación Plástica y Visual.</p>\n<p>Relación de Tareas con  los criterios de Evaluación resumidos, además de las tareas propuestas y la duración estimada. No obstante, nuestro proyecto está abierto a que cada docente añada lo que le parezca conveniente y provechoso para el proyecto.</p>\n<p><a href=\"{{context_path}}/content/resources/20260401220824057BM9/Cuadro_relacion_curricular.pdf\" title=\"CRITERIOS\" size=\"55.46 KB\" id=\"link_0\">Tabla de relación curricular</a></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnjen7xa-246nbzbnb</odePageId>
+      <odeBlockId>20260403093021FRSPEQ</odeBlockId>
+      <blockName>Rúbrica&amp;nbsp; de evaluación para el profesorado y para el alumnado</blockName>
+      <iconName>icon_diary</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnjen7xa-246nbzbnb</odePageId>
+          <odeBlockId>20260403093021FRSPEQ</odeBlockId>
+          <odeIdeviceId>202604012338414403HF</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start --><div class="exe-image-gallery-template"><!-- Idevice content start -->
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="202604012338414403HF" title="" href="{{context_path}}/content/resources/202604012338414403HF/Captura_de_Pantalla_2026-04-01_a_las_23.32.32.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/202604012338414403HF/Captura_de_Pantalla_2026-04-01_a_las_23.32.32_thumb.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_1" class="imageContainer"> <a idevice-id="202604012338414403HF" title="" href="{{context_path}}/content/resources/202604012338414403HF/Captura_de_Pantalla_2026-04-01_a_las_23.40.11.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/202604012338414403HF/Captura_de_Pantalla_2026-04-01_a_las_23.40.11_thumb.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div><!-- Idevice content end --></div><!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202604012338414403HF","img_0":{"img":"{{context_path}}/content/resources/202604012338414403HF/Captura_de_Pantalla_2026-04-01_a_las_23.32.32.png","thumbnail":"{{context_path}}/content/resources/202604012338414403HF/Captura_de_Pantalla_2026-04-01_a_las_23.32.32_thumb.png","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_1":{"img":"{{context_path}}/content/resources/202604012338414403HF/Captura_de_Pantalla_2026-04-01_a_las_23.40.11.png","thumbnail":"{{context_path}}/content/resources/202604012338414403HF/Captura_de_Pantalla_2026-04-01_a_las_23.40.11_thumb.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnjen7xa-246nbzbnb</odePageId>
+      <odeBlockId>20260403093021NPDMUG</odeBlockId>
+      <blockName>DUA</blockName>
+      <iconName>competencies</iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnjen7xa-246nbzbnb</odePageId>
+          <odeBlockId>20260403093021NPDMUG</odeBlockId>
+          <odeIdeviceId>20260402002948832CAW</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><strong>Atención a la Diversidad y Principios DUA</strong><br>El proyecto "Semillas de Ilusión" se ha diseñado bajo el enfoque del Diseño Universal para el Aprendizaje (DUA), garantizando que todos los estudiantes dispongan de múltiples formas de implicación, representación y acción. Entendemos que la diversidad es una riqueza y no un obstáculo, por lo que las tareas ofrecen itinerarios flexibles:</p>
+<p><strong>-Flexibilidad en la ejecución:</strong> Por ejemplo, en el diseño de planos, el alumnado puede optar por herramientas digitales avanzadas como GeoGebra, representaciones simplificadas en 2D o, si lo prefieren, dibujo técnico a mano sobre papel milimetrado. De esta forma, el objetivo (comprender la escala y el espacio) se cumple adaptándose a la pericia y destreza de cada estudiante.<br><strong>-Multimodalidad: </strong>La información y el progreso se presentan y se recogen en diversos formatos (visual en el vídeo, escrito en el blog, manipulativo en el huerto y auditivo en las asambleas).<br><strong>-Andamiaje:</strong> Se proporcionan plantillas de apoyo para el presupuesto y guías paso a paso para el riego, permitiendo que cada alumno alcance el éxito según su punto de partida, fomentando siempre la autonomía y el sentimiento de pertenencia al grupo.</p>
+<p>Este proyecto está diseñado para que todo el mundo pueda participar, sin importar sus habilidades previas o su ritmo de aprendizaje.</p>
+<p><img src="{{context_path}}/content/resources/20260402002948832CAW/ChatGPT_Image_2_abr_2026_00_32_39.png" title="atención a la diversidad en el huerto" width="1024" height="1536" alt="niños diversos trabajando "></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260402002948832CAW","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Atención a la Diversidad y Principios DUA</strong><br />El proyecto \"Semillas de Ilusión\" se ha diseñado bajo el enfoque del Diseño Universal para el Aprendizaje (DUA), garantizando que todos los estudiantes dispongan de múltiples formas de implicación, representación y acción. Entendemos que la diversidad es una riqueza y no un obstáculo, por lo que las tareas ofrecen itinerarios flexibles:</p>\n<p><strong>-Flexibilidad en la ejecución:</strong> Por ejemplo, en el diseño de planos, el alumnado puede optar por herramientas digitales avanzadas como GeoGebra, representaciones simplificadas en 2D o, si lo prefieren, dibujo técnico a mano sobre papel milimetrado. De esta forma, el objetivo (comprender la escala y el espacio) se cumple adaptándose a la pericia y destreza de cada estudiante.<br /><strong>-Multimodalidad: </strong>La información y el progreso se presentan y se recogen en diversos formatos (visual en el vídeo, escrito en el blog, manipulativo en el huerto y auditivo en las asambleas).<br /><strong>-Andamiaje:</strong> Se proporcionan plantillas de apoyo para el presupuesto y guías paso a paso para el riego, permitiendo que cada alumno alcance el éxito según su punto de partida, fomentando siempre la autonomía y el sentimiento de pertenencia al grupo.</p>\n<p>Este proyecto está diseñado para que todo el mundo pueda participar, sin importar sus habilidades previas o su ritmo de aprendizaje.</p>\n<p><img src=\"{{context_path}}/content/resources/20260402002948832CAW/ChatGPT_Image_2_abr_2026_00_32_39.png\" title=\"atención a la diversidad en el huerto\" width=\"1024\" height=\"1536\" alt=\"niños diversos trabajando \" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnjen7xf-zyjt4vz86</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Pasito a pasito</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Pasito a pasito</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Pasito a pasito</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Pasito a pasito</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnjen7xf-zyjt4vz86</odePageId>
+      <odeBlockId>20260403093021VRGLRU</odeBlockId>
+      <blockName>Hoja de ruta</blockName>
+      <iconName>roadmap</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnjen7xf-zyjt4vz86</odePageId>
+          <odeBlockId>20260403093021VRGLRU</odeBlockId>
+          <odeIdeviceId>20260401224012595LD1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><strong>¿Tenemos un plan? ¡Necesitamos un plan!</strong><br>Chicos y chicas, tener una buena idea es solo el 10% del éxito. El otro 90% es... ¡saber cuándo y cómo hacerlo! Construir "Semillas de Ilusión" no es algo que se hace en una tarde. Si queremos que el huerto sea una realidad y no un montón de tierra seca, no podemos ir "a lo loco". Imaginaos que compramos las semillas antes de tener el riego, o que montamos los bancales sin haber medido bien el suelo. ¡Sería un caos!</p>
+<p>Por eso, vamos a trabajar con un Cronograma (que es una palabra elegante para decir nuestro "Mapa del Tiempo").</p>
+<p><strong>Las 4 Estaciones de nuestro proyecto</strong><br>Hemos dividido el trabajo en fases claras para que nadie se pierda:</p>
+<p><strong>-Fase de Diseño y exploración:</strong> "Lápiz y cinta métrica". Aquí es donde nos convertimos en arquitectos. Medimos, dibujamos planos y ajustamos el presupuesto. ¡Si el plan falla aquí, el huerto cojea!<br><strong>-Fase económica y&nbsp; de Construcción:</strong> "Manos a la obra". Montamos los bancales y, lo más importante, instalamos el sistema de riego automático. Es la parte más física y offline.<br><strong>-Fase de brotes verdes y Digitalización:</strong> "Plantar y contar". Empezamos a cultivar y, a la vez, mantenemos el blog al día. Cada brote que salga tiene que tener su foto y su historia en la web.<br><strong>-Fase de Cine y Difusión</strong>: "Luces, cámara y... ¡acción!". Grabamos las últimas tomas, editamos el vídeo final y analizamos qué tal lo hemos hecho.</p>
+<p><img src="{{context_path}}/content/resources/20260401224012595LD1/Captura_de_Pantalla_2026-04-01_a_las_22.47.26.png" title="mental" width="951" height="345" alt="mapa"></p>
+<p><a href="https://www.mindomo.com/mindmap/proyecto-semillas-de-ilusin-e3e4d87a030f462294a2b4920b26a341" title="cronograma" target="_blank" rel="noopener" id="link_0">Mapa mental </a></p>
+<p>&nbsp;</p>
+<p><strong>El reto del tiempo</strong><br>Recordad: el presupuesto es limitado, pero el tiempo también. Cada grupo tendrá sus propios plazos. Si un equipo se retrasa, el siguiente no puede empezar.</p>
+<p>Reflexión de equipo: ¿Seremos capaces de cumplir el calendario? ¿Qué pasará si un día llueve y no podemos salir al patio?</p>
+<p>¡Eso también tiene que estar en nuestro plan!</p>
+<p><br></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260401224012595LD1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>¿Tenemos un plan? ¡Necesitamos un plan!</strong><br />Chicos y chicas, tener una buena idea es solo el 10% del éxito. El otro 90% es... ¡saber cuándo y cómo hacerlo! Construir \"Semillas de Ilusión\" no es algo que se hace en una tarde. Si queremos que el huerto sea una realidad y no un montón de tierra seca, no podemos ir \"a lo loco\". Imaginaos que compramos las semillas antes de tener el riego, o que montamos los bancales sin haber medido bien el suelo. ¡Sería un caos!</p>\n<p>Por eso, vamos a trabajar con un Cronograma (que es una palabra elegante para decir nuestro \"Mapa del Tiempo\").</p>\n<p><strong>Las 4 Estaciones de nuestro proyecto</strong><br />Hemos dividido el trabajo en fases claras para que nadie se pierda:</p>\n<p><strong>-Fase de Diseño y exploración:</strong> \"Lápiz y cinta métrica\". Aquí es donde nos convertimos en arquitectos. Medimos, dibujamos planos y ajustamos el presupuesto. ¡Si el plan falla aquí, el huerto cojea!<br /><strong>-Fase económica y  de Construcción:</strong> \"Manos a la obra\". Montamos los bancales y, lo más importante, instalamos el sistema de riego automático. Es la parte más física y offline.<br /><strong>-Fase de brotes verdes y Digitalización:</strong> \"Plantar y contar\". Empezamos a cultivar y, a la vez, mantenemos el blog al día. Cada brote que salga tiene que tener su foto y su historia en la web.<br /><strong>-Fase de Cine y Difusión</strong>: \"Luces, cámara y... ¡acción!\". Grabamos las últimas tomas, editamos el vídeo final y analizamos qué tal lo hemos hecho.</p>\n<p><img src=\"{{context_path}}/content/resources/20260401224012595LD1/Captura_de_Pantalla_2026-04-01_a_las_22.47.26.png\" title=\"mental\" width=\"951\" height=\"345\" alt=\"mapa\" /></p>\n<p><a href=\"https://www.mindomo.com/mindmap/proyecto-semillas-de-ilusin-e3e4d87a030f462294a2b4920b26a341\" title=\"cronograma\" target=\"_blank\" rel=\"noopener\" id=\"link_0\">Mapa mental </a></p>\n<p> </p>\n<p><strong>El reto del tiempo</strong><br />Recordad: el presupuesto es limitado, pero el tiempo también. Cada grupo tendrá sus propios plazos. Si un equipo se retrasa, el siguiente no puede empezar.</p>\n<p>Reflexión de equipo: ¿Seremos capaces de cumplir el calendario? ¿Qué pasará si un día llueve y no podemos salir al patio?</p>\n<p>¡Eso también tiene que estar en nuestro plan!</p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnjen7xg-j3cr7gtsc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Tareas</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tareas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tareas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnjen7xg-j3cr7gtsc</odePageId>
+      <odeBlockId>20260403093021EOBFRS</odeBlockId>
+      <blockName>Tu caja de herramientas digitales&amp;nbsp;</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnjen7xg-j3cr7gtsc</odePageId>
+          <odeBlockId>20260403093021EOBFRS</odeBlockId>
+          <odeIdeviceId>20260401225323279S41</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>¡Que nadie se agobie con la tecnología! Para que tengáis todo a mano, hemos creado un <strong>Padlet</strong> que será nuestro "cuartel general" digital. Allí encontraréis agrupados todos los recursos que vais a necesitar: desde la plantilla para el presupuesto y las herramientas para diseñar los planos, hasta los tutoriales para editar el vídeo final y el acceso directo al blog.</p>
+<p>Os he dejado el enlace justo aquí abajo y, por supuesto, también lo tenéis fijado en el tablón de Google Classroom. Así podréis entrar desde vuestra tablet en el patio, desde el ordenador de informática o desde casa si os viene la inspiración. ¡Haced clic y explorad vuestro nuevo escritorio de trabajo!</p>
+<p><a href="https://padlet.com/salvgon542/proyecto-huerto-semillas-de-ilusi-n-gvsp5ongmo0hpgz3" title="Padlet" id="link_2">https://padlet.com/salvgon542/proyecto-huerto-semillas-de-ilusi-n-gvsp5ongmo0hpgz3</a></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260401225323279S41","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Que nadie se agobie con la tecnología! Para que tengáis todo a mano, hemos creado un <strong>Padlet</strong> que será nuestro \"cuartel general\" digital. Allí encontraréis agrupados todos los recursos que vais a necesitar: desde la plantilla para el presupuesto y las herramientas para diseñar los planos, hasta los tutoriales para editar el vídeo final y el acceso directo al blog.</p>\n<p>Os he dejado el enlace justo aquí abajo y, por supuesto, también lo tenéis fijado en el tablón de Google Classroom. Así podréis entrar desde vuestra tablet en el patio, desde el ordenador de informática o desde casa si os viene la inspiración. ¡Haced clic y explorad vuestro nuevo escritorio de trabajo!</p>\n<p><a href=\"https://padlet.com/salvgon542/proyecto-huerto-semillas-de-ilusi-n-gvsp5ongmo0hpgz3\" title=\"Padlet\" id=\"link_2\">https://padlet.com/salvgon542/proyecto-huerto-semillas-de-ilusi-n-gvsp5ongmo0hpgz3</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnjen7xg-j3cr7gtsc</odePageId>
+      <odeBlockId>20260403093021RYDULN</odeBlockId>
+      <blockName>Herramientas para el profesorado</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnjen7xg-j3cr7gtsc</odePageId>
+          <odeBlockId>20260403093021RYDULN</odeBlockId>
+          <odeIdeviceId>20260401230031920H2S</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><strong>Recursos y Repositorio para el Profesorado</strong><br>Para facilitar la gestión y el seguimiento del proyecto, hemos centralizado todos los recursos docentes en un <strong>Symbaloo</strong>. En este entorno web visual, encontraréis acceso directo a la normativa curricular vinculada, las rúbricas de evaluación, plantillas de seguimiento del presupuesto y guías técnicas sobre riego y cultivo. Este escritorio virtual está concebido como un espacio dinámico y colaborativo: os invitamos a enriquecerlo añadiendo cualquier herramienta, lectura o recurso digital que consideréis relevante durante el desarrollo de las sesiones. Podéis acceder al Symbaloo a través del siguiente enlace y también lo encontraréis disponible en nuestra carpeta compartida de coordinación.</p>
+<p><a href="https://www.symbaloo.com/shared/AAAABjaOl1UAA42ADRm3yQ==" title="Symbaloo Sheyla" id="link_3">https://www.symbaloo.com/shared/AAAABjaOl1UAA42ADRm3yQ==</a></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260401230031920H2S","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Recursos y Repositorio para el Profesorado</strong><br />Para facilitar la gestión y el seguimiento del proyecto, hemos centralizado todos los recursos docentes en un <strong>Symbaloo</strong>. En este entorno web visual, encontraréis acceso directo a la normativa curricular vinculada, las rúbricas de evaluación, plantillas de seguimiento del presupuesto y guías técnicas sobre riego y cultivo. Este escritorio virtual está concebido como un espacio dinámico y colaborativo: os invitamos a enriquecerlo añadiendo cualquier herramienta, lectura o recurso digital que consideréis relevante durante el desarrollo de las sesiones. Podéis acceder al Symbaloo a través del siguiente enlace y también lo encontraréis disponible en nuestra carpeta compartida de coordinación.</p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAABjaOl1UAA42ADRm3yQ==\" title=\"Symbaloo Sheyla\" id=\"link_3\">https://www.symbaloo.com/shared/AAAABjaOl1UAA42ADRm3yQ==</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnjen7xg-j3cr7gtsc</odePageId>
+      <odeBlockId>20260403093021VAMYJC</odeBlockId>
+      <blockName>Producto final -Vídeo documental</blockName>
+      <iconName>gallery</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnjen7xg-j3cr7gtsc</odePageId>
+          <odeBlockId>20260403093021VAMYJC</odeBlockId>
+          <odeIdeviceId>202604012311339420Q9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><strong>El Gran Estreno: <em>Nuestro Vídeo Documental</em></strong><br>¡Ha llegado el momento de que el mundo (y todo el cole) vea lo que habéis conseguido! El producto final de "Semillas de Ilusión" no es solo un huerto con tomates, sino un vídeo increíble creado por vosotros mismos.</p>
+<p>Para hacerlo, podréis usar herramientas como Powtoon (para darle un toque de animación) o Canva Vídeo (si preferís algo más cinematográfico).</p>
+<p><strong>¿En qué se basa el vídeo?</strong><br>No tenéis que inventar nada nuevo: vuestro guion ya está escrito en el Blog. Repasad todas las entradas, fotos y reflexiones que habéis subido semana tras semana. Esa es la base de vuestra historia.</p>
+<p><strong>&nbsp;¿Qué tiene que aparecer?</strong><br>Un buen documental no es solo decir "plantamos y creció". Queremos ver la historia real:</p>
+<p>Lo bueno y lo malo: Contad vuestros éxitos, pero no escondáis los problemas. ¿Se rompió un bancal? ¿El presupuesto no cuadraba al principio? ¡Contadlo!<br><strong>-El valor de los errores</strong>: En este proyecto, equivocarse es de valientes. Queremos que expliquéis qué aprendisteis cuando algo no salió a la primera. Los errores son las mejores lecciones.<br>Tomas falsas y momentos divertidos: ¡El humor es fundamental! Si alguien se tropezó con la manguera o hubo un ataque de risa grabando, incluidlo. Queremos ver que, además de trabajar duro, ¡lo habéis pasado genial!<br>&nbsp;<br><strong>-Consejo de dirección:</strong> Recordad que el vídeo tiene que explicar los "pormenores" del proyecto para que el año que viene, otros cursos puedan aprender de vuestra experiencia.</p>
+<p>¡Luces, cámara y... al huerto!</p>
+<p><img src="{{context_path}}/content/resources/202604012311339420Q9/ChatGPT_Image_1_abr_2026_23_19_38.png" title="video en el huerto" width="1440" height="960" alt="niños "></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202604012311339420Q9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>El Gran Estreno: <em>Nuestro Vídeo Documental</em></strong><br />¡Ha llegado el momento de que el mundo (y todo el cole) vea lo que habéis conseguido! El producto final de \"Semillas de Ilusión\" no es solo un huerto con tomates, sino un vídeo increíble creado por vosotros mismos.</p>\n<p>Para hacerlo, podréis usar herramientas como Powtoon (para darle un toque de animación) o Canva Vídeo (si preferís algo más cinematográfico).</p>\n<p><strong>¿En qué se basa el vídeo?</strong><br />No tenéis que inventar nada nuevo: vuestro guion ya está escrito en el Blog. Repasad todas las entradas, fotos y reflexiones que habéis subido semana tras semana. Esa es la base de vuestra historia.</p>\n<p><strong> ¿Qué tiene que aparecer?</strong><br />Un buen documental no es solo decir \"plantamos y creció\". Queremos ver la historia real:</p>\n<p>Lo bueno y lo malo: Contad vuestros éxitos, pero no escondáis los problemas. ¿Se rompió un bancal? ¿El presupuesto no cuadraba al principio? ¡Contadlo!<br /><strong>-El valor de los errores</strong>: En este proyecto, equivocarse es de valientes. Queremos que expliquéis qué aprendisteis cuando algo no salió a la primera. Los errores son las mejores lecciones.<br />Tomas falsas y momentos divertidos: ¡El humor es fundamental! Si alguien se tropezó con la manguera o hubo un ataque de risa grabando, incluidlo. Queremos ver que, además de trabajar duro, ¡lo habéis pasado genial!<br /> <br /><strong>-Consejo de dirección:</strong> Recordad que el vídeo tiene que explicar los \"pormenores\" del proyecto para que el año que viene, otros cursos puedan aprender de vuestra experiencia.</p>\n<p>¡Luces, cámara y... al huerto!</p>\n<p><img src=\"{{context_path}}/content/resources/202604012311339420Q9/ChatGPT_Image_1_abr_2026_23_19_38.png\" title=\"video en el huerto\" width=\"1440\" height=\"960\" alt=\"niños \" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnjen7xh-15bpwn1u8</odePageId>
+  <odeParentPageId>page-mnjen7xg-j3cr7gtsc</odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnjen7xh-15bpwn1u8</odePageId>
+      <odeBlockId>20260403093021ZWYHMP</odeBlockId>
+      <blockName>Evaluación</blockName>
+      <iconName>diary</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnjen7xh-15bpwn1u8</odePageId>
+          <odeBlockId>20260403093021ZWYHMP</odeBlockId>
+          <odeIdeviceId>20260401232139473L1H</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><strong>¿Cómo vamos a conseguir el "10"? (La Hoja de Ruta al Éxito)</strong><br>Seguro que os estáis preguntando: "Vale, esto es muy divertido, pero... ¿cómo nos van a evaluar?". Pues bien, no va a ser un examen sorpresa. Para este proyecto tenemos una Rúbrica.</p>
+<p>Pasad de rollos raros: una rúbrica es como la guía de un videojuego que te dice exactamente qué puntos tienes que ganar para pasarte el nivel con la máxima puntuación. Si queréis llegar al 10, ¡solo tenéis que mirar la tabla!</p>
+<p><strong>¿Cuándo sacaremos la lupa?</strong><br>Haremos dos paradas importantes para evaluar cómo va todo:</p>
+<p>Al terminar la Fase 2 (Diseño): Veremos vuestros planos y vuestra creatividad.<br>Al terminar la Fase 3 (Presupuesto): Comprobaremos si habéis sido unos "hachas" de las finanzas.<br><strong>¿En qué se va a fijar el profe?</strong><br>No solo cuenta que el dibujo sea bonito. Vamos a evaluar tres "superpoderes":</p>
+<p>- Capacidad Técnica: ¿Los bancales están bien pensados? ¿El riego automático tiene sentido o va a inundar el patio?<br>- Precisión Matemática: ¡Ojo con los números! Vamos a ver si las medidas de los planos encajan con la realidad y si las cuentas del presupuesto cuadran hasta el último céntimo. ¡Nada de inventarse los precios!<br>- Uso Responsable de la Tecnología: ¿Habéis usado bien las herramientas del Padlet? ¿Vuestras entradas en el blog son claras y están cuidadas? No se trata de usar el ordenador por usarlo, sino de usarlo como auténticos profesionales.<br>&nbsp; &nbsp; &nbsp; &nbsp;Antes de entregar cualquier fase, echadle un vistazo a la rúbrica en vuestro Classroom. Si vuestro trabajo cumple con lo que pone en la columna del "Excelente"... ¡el 10 ya es vuestro!</p>
+<p><img src="{{context_path}}/content/resources/202604012338414403HF/Captura_de_Pantalla_2026-04-01_a_las_23.32.32.png" title="ALUMNADO" width="677" height="485" alt="RÚBRICA"></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260401232139473L1H","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>¿Cómo vamos a conseguir el \"10\"? (La Hoja de Ruta al Éxito)</strong><br />Seguro que os estáis preguntando: \"Vale, esto es muy divertido, pero... ¿cómo nos van a evaluar?\". Pues bien, no va a ser un examen sorpresa. Para este proyecto tenemos una Rúbrica.</p>\n<p>Pasad de rollos raros: una rúbrica es como la guía de un videojuego que te dice exactamente qué puntos tienes que ganar para pasarte el nivel con la máxima puntuación. Si queréis llegar al 10, ¡solo tenéis que mirar la tabla!</p>\n<p><strong>¿Cuándo sacaremos la lupa?</strong><br />Haremos dos paradas importantes para evaluar cómo va todo:</p>\n<p>Al terminar la Fase 2 (Diseño): Veremos vuestros planos y vuestra creatividad.<br />Al terminar la Fase 3 (Presupuesto): Comprobaremos si habéis sido unos \"hachas\" de las finanzas.<br /><strong>¿En qué se va a fijar el profe?</strong><br />No solo cuenta que el dibujo sea bonito. Vamos a evaluar tres \"superpoderes\":</p>\n<p>- Capacidad Técnica: ¿Los bancales están bien pensados? ¿El riego automático tiene sentido o va a inundar el patio?<br />- Precisión Matemática: ¡Ojo con los números! Vamos a ver si las medidas de los planos encajan con la realidad y si las cuentas del presupuesto cuadran hasta el último céntimo. ¡Nada de inventarse los precios!<br />- Uso Responsable de la Tecnología: ¿Habéis usado bien las herramientas del Padlet? ¿Vuestras entradas en el blog son claras y están cuidadas? No se trata de usar el ordenador por usarlo, sino de usarlo como auténticos profesionales.<br />       Antes de entregar cualquier fase, echadle un vistazo a la rúbrica en vuestro Classroom. Si vuestro trabajo cumple con lo que pone en la columna del \"Excelente\"... ¡el 10 ya es vuestro!</p>\n<p><img src=\"{{context_path}}/content/resources/202604012338414403HF/Captura_de_Pantalla_2026-04-01_a_las_23.32.32.png\" title=\"ALUMNADO\" width=\"677\" height=\"485\" alt=\"RÚBRICA\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnjen7xh-15bpwn1u8</odePageId>
+      <odeBlockId>20260403093021HRSIYX</odeBlockId>
+      <blockName>Autoevaluación colectiva-Diana</blockName>
+      <iconName>icon_objective</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnjen7xh-15bpwn1u8</odePageId>
+          <odeBlockId>20260403093021HRSIYX</odeBlockId>
+          <odeIdeviceId>20260401233339445WCA</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><strong>¡ La Diana de Equipo: ¡Mide tu "Poder Colectivo"!</strong><br>En "Semillas de Ilusión" no solo importa que las lechugas crezcan o que el vídeo quede de cine. Lo que de verdad nos convierte en un equipo imparable es cómo trabajamos juntos.</p>
+<p>Para medir esto, no usaremos un examen, sino una Diana de Evaluación. ¿Sabéis cómo funciona? Cuanto más cerca del centro esté vuestro punto, ¡más puntería habéis tenido en ese valor!</p>
+<p><strong>&nbsp;¿Cuándo lanzamos los dardos?</strong><br>La usaremos de forma transversal (es decir, poco a poco en vuestro Blog) y, sobre todo, al llegar a la Fase 5, cuando estemos difundiendo nuestro proyecto y defendiendo vuestro trabajo ante los demás.</p>
+<p><strong>¿Qué vamos a evaluar? (Las 4 zonas de la Diana)</strong><br>En esta diana, os evaluaréis vosotros mismos (autoevaluación) y también a vuestros compañeros (coevaluación) basándoos en estos cuatro puntos:</p>
+<p><strong>-Participación:</strong> ¿Te has remangado cuando tocaba trabajar o te has quedado mirando? Aquí puntuamos las ganas y la implicación.<br><strong>-Gestión Emocional</strong>: Esta es clave. Cuando algo salió mal o el presupuesto no cuadraba, ¿mantuviste la calma y fuiste positivo? ¿O te rendiste a la primera? Los retos se superan con buena actitud.<br><strong>-Comunicación: </strong>¿Cómo habéis hablado en el blog y en el patio? Evaluamos si habéis usado un lenguaje respetuoso, si habéis escuchado las ideas de los demás y si habéis comunicado vuestros avances de forma clara.<br><strong>-Responsabilidad: </strong>Cada uno tiene un rol (tesorero, fotógrafo, jefe de riego...). ¿Has cumplido con tu parte o han tenido que hacerla los demás por ti?<br>&nbsp;<br>&nbsp; &nbsp; &nbsp; &nbsp; <strong>&nbsp; &nbsp; &nbsp; &nbsp;Recuerda:</strong> La diana no sirve para "chivarse" de nadie, sino para darnos cuenta de en qué somos unos cracks y en qué podemos mejorar para el próximo proyecto.</p>
+<p>¡La honestidad es lo que nos hace crecer!</p>
+<p><img src="{{context_path}}/content/resources/20260401233339445WCA/Captura_de_Pantalla_2026-04-01_a_las_23.36.56.png" title="coevaluación" width="554" height="495" alt="diana" style="display: block; margin-left: auto; margin-right: auto;"></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260401233339445WCA","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>¡ La Diana de Equipo: ¡Mide tu \"Poder Colectivo\"!</strong><br />En \"Semillas de Ilusión\" no solo importa que las lechugas crezcan o que el vídeo quede de cine. Lo que de verdad nos convierte en un equipo imparable es cómo trabajamos juntos.</p>\n<p>Para medir esto, no usaremos un examen, sino una Diana de Evaluación. ¿Sabéis cómo funciona? Cuanto más cerca del centro esté vuestro punto, ¡más puntería habéis tenido en ese valor!</p>\n<p><strong> ¿Cuándo lanzamos los dardos?</strong><br />La usaremos de forma transversal (es decir, poco a poco en vuestro Blog) y, sobre todo, al llegar a la Fase 5, cuando estemos difundiendo nuestro proyecto y defendiendo vuestro trabajo ante los demás.</p>\n<p><strong>¿Qué vamos a evaluar? (Las 4 zonas de la Diana)</strong><br />En esta diana, os evaluaréis vosotros mismos (autoevaluación) y también a vuestros compañeros (coevaluación) basándoos en estos cuatro puntos:</p>\n<p><strong>-Participación:</strong> ¿Te has remangado cuando tocaba trabajar o te has quedado mirando? Aquí puntuamos las ganas y la implicación.<br /><strong>-Gestión Emocional</strong>: Esta es clave. Cuando algo salió mal o el presupuesto no cuadraba, ¿mantuviste la calma y fuiste positivo? ¿O te rendiste a la primera? Los retos se superan con buena actitud.<br /><strong>-Comunicación: </strong>¿Cómo habéis hablado en el blog y en el patio? Evaluamos si habéis usado un lenguaje respetuoso, si habéis escuchado las ideas de los demás y si habéis comunicado vuestros avances de forma clara.<br /><strong>-Responsabilidad: </strong>Cada uno tiene un rol (tesorero, fotógrafo, jefe de riego...). ¿Has cumplido con tu parte o han tenido que hacerla los demás por ti?<br /> <br />        <strong>       Recuerda:</strong> La diana no sirve para \"chivarse\" de nadie, sino para darnos cuenta de en qué somos unos cracks y en qué podemos mejorar para el próximo proyecto.</p>\n<p>¡La honestidad es lo que nos hace crecer!</p>\n<p><img src=\"{{context_path}}/content/resources/20260401233339445WCA/Captura_de_Pantalla_2026-04-01_a_las_23.36.56.png\" title=\"coevaluación\" width=\"554\" height=\"495\" alt=\"diana\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnjen7xh-lqfqw23jq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnjen7xh-lqfqw23jq</odePageId>
+      <odeBlockId>20260403093021PQNVDQ</odeBlockId>
+      <blockName>Autoría</blockName>
+      <iconName>download</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnjen7xh-lqfqw23jq</odePageId>
+          <odeBlockId>20260403093021PQNVDQ</odeBlockId>
+          <odeIdeviceId>202604012353217085OV</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><strong>&nbsp;Créditos y Descarga del Proyecto</strong><br>Este recurso educativo ha sido diseñado como una Situación de Aprendizaje práctica y competencial para el tercer ciclo de Educación Primaria.</p>
+<p><strong>Autoría:</strong> Sheyla Álvarez González , las imágenes están hechas con inteligencia artificial.&nbsp;<br><strong>Descripción:</strong> Proyecto híbrido de creación de un huerto urbano escolar gestionado por el alumnado, que integra matemáticas, tecnología, lengua y educación emocional.<br><strong>Licencia de uso:</strong> Este material está publicado bajo una licencia Creative Commons Atribución-NoComercial-CompartirIgual (CC BY-NC-SA 4.0).</p>
+<p>Esto significa que puedes usarlo, adaptarlo y mejorar siempre que menciones la autoría original, no lo uses para fines comerciales y compartas tu versión bajo esta misma licencia.</p>
+<p><br>&nbsp;<br><strong>&nbsp;¡Descarga y personaliza!</strong><br>¿Quieres adaptar "Semillas de Ilusión" a tu propio centro? Te facilitamos el archivo original para que no tengas que empezar de cero.</p>
+<p><br></p>
+<p>&nbsp;<br><strong>Nota para el profesorado:</strong> Al descargar el archivo, tendrás acceso a las plantillas de las rúbricas, la estructura del blog y el mapa de la diana de evaluación listos para imprimir o subir a vuestro Classroom.</p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202604012353217085OV","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong> Créditos y Descarga del Proyecto</strong><br />Este recurso educativo ha sido diseñado como una Situación de Aprendizaje práctica y competencial para el tercer ciclo de Educación Primaria.</p>\n<p><strong>Autoría:</strong> Sheyla Álvarez González , las imágenes están hechas con inteligencia artificial. <br /><strong>Descripción:</strong> Proyecto híbrido de creación de un huerto urbano escolar gestionado por el alumnado, que integra matemáticas, tecnología, lengua y educación emocional.<br /><strong>Licencia de uso:</strong> Este material está publicado bajo una licencia Creative Commons Atribución-NoComercial-CompartirIgual (CC BY-NC-SA 4.0).</p>\n<p>Esto significa que puedes usarlo, adaptarlo y mejorar siempre que menciones la autoría original, no lo uses para fines comerciales y compartas tu versión bajo esta misma licencia.</p>\n<p><br /> <br /><strong> ¡Descarga y personaliza!</strong><br />¿Quieres adaptar \"Semillas de Ilusión\" a tu propio centro? Te facilitamos el archivo original para que no tengas que empezar de cero.</p>\n<p><br /></p>\n<p> <br /><strong>Nota para el profesorado:</strong> Al descargar el archivo, tendrás acceso a las plantillas de las rúbricas, la estructura del blog y el mapa de la diana de evaluación listos para imprimir o subir a vuestro Classroom.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
